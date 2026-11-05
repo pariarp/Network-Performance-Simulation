@@ -5,7 +5,7 @@
 
 **Master 1 Informatique - DataScale | Université Paris-Saclay (2025-2026)**
 
-**Auteurs :** Paria RAHMATPANAH [22503767] & Emmy MARIE-JOSEPH [22102295]
+**Auteurs :** Paria RAHMATPANAH & Emmy MARIE-JOSEPH
 
 ---
 
