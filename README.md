@@ -31,8 +31,7 @@ Le projet répond aux demandes du sujet de simulation MAC.
 ├── mac_simulator.py
 ├── experiences.py
 ├── plots.py
-├── README.md
-└── rapport.pdf
+└──  README.md
 ```
 
 ---
